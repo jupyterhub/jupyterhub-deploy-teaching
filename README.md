@@ -1,7 +1,7 @@
 # Deploy JupyterHub for teaching
 
 [![Google Group](https://img.shields.io/badge/-Google%20Group-lightgrey.svg)](https://groups.google.com/forum/#!forum/jupyter)
-[![Documentation Status](http://readthedocs.org/projects/jupyterhub-deploy-teaching/badge/?version=latest)](http://jupyterhub-deploy-teaching.readthedocs.org/en/latest/?badge=latest)
+[![Documentation Status](https://readthedocs.org/projects/jupyterhub-deploy-teaching/badge/?version=latest)](https://jupyterhub-deploy-teaching.readthedocs.org/en/latest/?badge=latest)
 
 The goal of this repository is to produce a reference deployment of JupyterHub
 for teaching with nbgrader.
@@ -57,7 +57,7 @@ For *managing users and services* on the server, you will:
 
 ## Installation
 
-Follow the detailed instructions in the [Installation Guide](http://jupyterhub-deploy-teaching.readthedocs.org/en/latest/installation.html).
+Follow the detailed instructions in the [Installation Guide](https://jupyterhub-deploy-teaching.readthedocs.org/en/latest/installation.html).
 
 The basic steps are:
 - Create the hosts group with Fully Qualified Domain Names (FQDNs) of the hosts
@@ -70,7 +70,7 @@ The basic steps are:
 The nbgrader package is installed when JupyterHub is installed using the
 steps in the Installation Guide.
 
-View the [documentation for detailed configuration steps](http://jupyterhub-deploy-teaching.readthedocs.org/en/latest/configure-nbgrader.html). The basic steps to
+View the [documentation for detailed configuration steps](https://jupyterhub-deploy-teaching.readthedocs.org/en/latest/configure-nbgrader.html). The basic steps to
 configure formgrade or nbgrader's notebook extensions are:
 
 - activate the extension ``nbgrader extension activate``
@@ -82,12 +82,12 @@ configure formgrade or nbgrader's notebook extensions are:
 ## Using nbgrader
 
 With this reference deployment, instructors can start to use nbgrader.
-The [Using nbgrader section](http://jupyterhub-deploy-teaching.readthedocs.org/en/latest/use-nbgrader.html)
+The [Using nbgrader section](https://jupyterhub-deploy-teaching.readthedocs.org/en/latest/use-nbgrader.html)
 of the reference deployment documentation gives brief instructions about
 creating course assignments, releasing them to students, and grading student
 submissions.
 
-For full details about nbgrader and its features, see the [nbgrader documentation](http://nbgrader.readthedocs.org/en/latest/).
+For full details about nbgrader and its features, see the [nbgrader documentation](https://nbgrader.readthedocs.org/en/latest/).
 
 ## Notes
 
